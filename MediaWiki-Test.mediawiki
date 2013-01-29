@@ -1,11 +1,9 @@
 ==SNSAPI Table of Contents==
 
 * [[Home]]
-
 * [[Introduction]]
 ** [[Apply for App Key]]
 ** [[Configurations]]
-
 * Developer Page
 ** [[The Vision of SNSAPI]]
 ** [[A simple tutorial , Give you a brief show]]
@@ -20,10 +18,8 @@
 ** [[App Developer]]
 *** [[App List]]
 *** [[Wishlist of New Apps]]
-
 * User Page
 ** [[End User]]
-
 * Other
 ** [[Note]]
 ** [[Reference]]
