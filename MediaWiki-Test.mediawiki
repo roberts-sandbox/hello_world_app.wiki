@@ -1,25 +1,7 @@
-==SNSAPI Table of Contents==
-
-* [[Home]]
-* [[Introduction]]
-** [[Apply for App Key]]
-** [[Configurations]]
-* Developer Page
-** [[The Vision of SNSAPI]]
-** [[A simple tutorial , Give you a brief show]]
-** [[Workflow]]
-** [[Coding Convention]]
-** [[snsapi Developer]]
-*** [[Wish/TODO List]]
-*** [[Talk Page]]
-** [[Plugin Developer]]
-*** [[Wishlist of New Platforms]]
-*** [[Status Attributes]]
-** [[App Developer]]
-*** [[App List]]
-*** [[Wishlist of New Apps]]
-* User Page
-** [[End User]]
-* Other
-** [[Note]]
-** [[Reference]]
+* Start each line
+* with an [[Wikipedia:asterisk|asterisk]] (*).
+** More asterisks gives deeper
+*** and deeper levels.
+* Line breaks<br />don't break levels.
+*** But jumping levels creates empty space.
+Any other start ends the list.
