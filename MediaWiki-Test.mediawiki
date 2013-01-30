@@ -14,9 +14,11 @@
 ** [[snsapi Developer]]
 *** [[Wish/TODO List]]
 *** [[Talk Page]]
+
 ** [[Plugin Developer]]
 *** [[Wishlist of New Platforms]]
 *** [[Status Attributes]]
+
 ** [[App Developer]]
 *** [[App List]]
 *** [[Wishlist of New Apps]]
