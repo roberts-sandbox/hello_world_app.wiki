@@ -2,6 +2,12 @@ The template of a plugin
 ========================
 Plugin data is stored in folder with the name of the plugin. So as to be activated, the plugin should be in the `modules` folder of _awerem-computer_.
 
+```ruby
+def yo
+   print "Hi"
+end
+```
+
 ```Markdown
 plugin_name
  ├ __init__.py
