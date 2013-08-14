@@ -11,7 +11,7 @@ plugin_name
  ╰ your_own_files
 ```
 
-```html
+```HTML
 <!DOCTYPE html>
 <html>
     <head>
